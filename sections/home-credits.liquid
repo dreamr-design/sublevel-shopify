@@ -1,0 +1,71 @@
+<section class="section section--line" aria-labelledby="credits-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h2 id="credits-title">One credit. One sound. <span class="muted">Forever.</span></h2>
+          </div>
+        </div>
+        <ol class="steps">
+          <li class="reveal"><h3>{{ section.settings.heading }}</h3><p>{{ section.settings.text_2 }}</p></li>
+          <li class="reveal"><h3>{{ section.settings.heading_2 }}</h3><p>{{ section.settings.text_3 }}</p></li>
+          <li class="reveal"><h3>{{ section.settings.heading_3 }}</h3><p>{{ section.settings.text_4 }}</p></li>
+        </ol>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "One credit. One...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "How credits work"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Audition everything, free"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Preview any loop in key and at your project tempo before you spend a thing."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Spend by the sound, or the pack"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "One credit for a one-shot or loop. Take a whole pack at once and it costs less than the sum of its parts."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Keep it, release it"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Everything you download stays yours, cleared for release, sync and client work. Even if you cancel."
+    }
+  ],
+  "presets": [
+    {
+      "name": "One credit. One...",
+      "category": "Home"
+    }
+  ]
+}
+{% endschema %}

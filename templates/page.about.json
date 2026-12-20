@@ -1,0 +1,42 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "pagehead": {
+      "type": "about-page-head",
+      "settings": {}
+    },
+    "story": {
+      "type": "about-story",
+      "settings": {}
+    },
+    "numbers": {
+      "type": "about-numbers",
+      "settings": {}
+    },
+    "team": {
+      "type": "about-team",
+      "settings": {}
+    },
+    "principles": {
+      "type": "about-principles",
+      "settings": {}
+    },
+    "timeline": {
+      "type": "about-timeline",
+      "settings": {}
+    },
+    "closing": {
+      "type": "about-closing",
+      "settings": {}
+    }
+  },
+  "order": [
+    "pagehead",
+    "story",
+    "numbers",
+    "team",
+    "principles",
+    "timeline",
+    "closing"
+  ]
+}

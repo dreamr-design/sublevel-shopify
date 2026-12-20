@@ -1,0 +1,116 @@
+<section class="section section--line" aria-labelledby="timeline-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h2 id="timeline-title">{{ section.settings.heading }}</h2>
+          </div>
+        </div>
+        <ol class="timeline">
+          <li class="reveal"><time datetime="2016">2016</time><div><h3>{{ section.settings.heading_2 }}</h3><p>{{ section.settings.text_2 }}</p></div></li>
+          <li class="reveal"><time datetime="2018">2018</time><div><h3>{{ section.settings.heading_3 }}</h3><p>{{ section.settings.text_3 }}</p></div></li>
+          <li class="reveal"><time datetime="2020">2020</time><div><h3>{{ section.settings.heading_4 }}</h3><p>{{ section.settings.text_4 }}</p></div></li>
+          <li class="reveal"><time datetime="2022">2022</time><div><h3>{{ section.settings.heading_5 }}</h3><p>{{ section.settings.text_5 }}</p></div></li>
+          <li class="reveal"><time datetime="2024">2024</time><div><h3>{{ section.settings.heading_6 }}</h3><p>{{ section.settings.text_6 }}</p></div></li>
+          <li class="reveal"><time datetime="2026">2026</time><div><h3>{{ section.settings.heading_7 }}</h3><p>{{ section.settings.text_7 }}</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Ten years after dark.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Timeline"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Ten years after dark."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Thursday nights begin"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "A basement on the Maas, one sound system, a shared drive of loops."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Basement Tapes, Vol. 1"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "The first pack, pay what you want. It covered a year of rent on the room."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "The collective goes wide"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "With the clubs shut, twelve producers join from four countries, working over the drive."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Credits and the Montréal room"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "One credit, one sound. Sol opens a second studio across the Atlantic."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_6",
+      "label": "Heading 6",
+      "default": "The Booth opens"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "Key finder, Camelot planner and stems for DJs, in the same account as the sounds."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_7",
+      "label": "Heading 7",
+      "default": "142 packs, 48,000 members"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "And the Thursday night still runs, same basement, better speakers."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Ten years after dark.",
+      "category": "About · Sublevel Audio"
+    }
+  ]
+}
+{% endschema %}

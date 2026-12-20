@@ -1,0 +1,108 @@
+<section class="section section--line" id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-head section-head--center reveal">
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h2 id="faq-title">{{ section.settings.heading }}</h2>
+          </div>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>What does royalty-free mean here?</summary>
+            <p>{{ section.settings.text_2 }}</p>
+          </details>
+          <details>
+            <summary>What does the licence let me do?</summary>
+            <p>{{ section.settings.text_3 }}</p>
+          </details>
+          <details>
+            <summary>Do unused credits roll over?</summary>
+            <p>{{ section.settings.text_4 }}</p>
+          </details>
+          <details>
+            <summary>What happens to my sounds if I cancel?</summary>
+            <p>{{ section.settings.text_5 }}</p>
+          </details>
+          <details>
+            <summary>How is the Booth different from the other plans?</summary>
+            <p>{{ section.settings.text_6 }}</p>
+          </details>
+          <details>
+            <summary>Can I buy a pack without subscribing?</summary>
+            <p>{{ section.settings.text_7 }}</p>
+          </details>
+          <details>
+            <summary>What format are the files in?</summary>
+            <p>{{ section.settings.text_8 }}</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "The small print, in...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Questions"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "The small print, in large print."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "You pay once, with a credit or a pack price, and never owe us anything again. No royalties, no revenue share, no clearance forms, however many streams or syncs the track gets."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Use any sound you download in your own music, remixes, DJ sets, film and game scores, ads and client work, released anywhere. The one thing you cannot do is resell or give away the sounds on their own, as samples or inside another sample pack or library."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Yes. Starter rolls over up to 200 credits, Producer up to 600 and Booth up to 100. On Label they never expire while you are subscribed. If you cancel, your balance stays spendable for 90 days."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Nothing. The licence is perpetual. Everything you downloaded stays yours to use and release, and your download history stays in your account so you can grab files again later."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "The Booth is for DJs first: offline BPM, key and energy analysis, the Camelot set planner, unlimited stem splits and a monthly drop of DJ edits and transition packs. It comes with 50 credits for the odd loop or one-shot. Label includes the full Booth."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "Yes. Every pack has a one-off price, from $19. You get the same royalty-free licence as subscribers and can download it as often as you need."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_8",
+      "label": "Text 8",
+      "default": "24-bit WAV at 44.1 kHz, labelled with tempo and key in the file name. Stems from the splitter export as 24-bit WAV, bar-aligned to the original track."
+    }
+  ],
+  "presets": [
+    {
+      "name": "The small print, in...",
+      "category": "Pricing · Sublevel Audio"
+    }
+  ]
+}
+{% endschema %}

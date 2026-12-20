@@ -1,0 +1,219 @@
+<section class="section" aria-labelledby="team-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h2 id="team-title">{{ section.settings.heading }}</h2>
+          </div>
+          <p class="lead">{{ section.settings.text_2 }}</p>
+        </div>
+        <ul class="team">
+          <li class="person reveal">
+            <div class="person__id"><span class="avatar avatar--ember" aria-hidden="true">IV</span><div><h3>{{ section.settings.heading_2 }}</h3><p class="person__role">{{ section.settings.text_3 }}</p></div></div>
+            <p>{{ section.settings.text_4 }}</p>
+            <p class="person__packs">{{ section.settings.text_5 }}</p>
+          </li>
+          <li class="person reveal">
+            <div class="person__id"><span class="avatar" aria-hidden="true">DA</span><div><h3>{{ section.settings.heading_3 }}</h3><p class="person__role">{{ section.settings.text_6 }}</p></div></div>
+            <p>{{ section.settings.text_7 }}</p>
+            <p class="person__packs">{{ section.settings.text_8 }}</p>
+          </li>
+          <li class="person reveal">
+            <div class="person__id"><span class="avatar avatar--bone" aria-hidden="true">SM</span><div><h3>{{ section.settings.heading_4 }}</h3><p class="person__role">{{ section.settings.text_9 }}</p></div></div>
+            <p>{{ section.settings.text_10 }}</p>
+            <p class="person__packs">{{ section.settings.text_11 }}</p>
+          </li>
+          <li class="person reveal">
+            <div class="person__id"><span class="avatar avatar--lilac" aria-hidden="true">NH</span><div><h3>{{ section.settings.heading_5 }}</h3><p class="person__role">{{ section.settings.text_12 }}</p></div></div>
+            <p>{{ section.settings.text_13 }}</p>
+            <p class="person__packs">{{ section.settings.text_14 }}</p>
+          </li>
+          <li class="person reveal">
+            <div class="person__id"><span class="avatar" aria-hidden="true">KL</span><div><h3>{{ section.settings.heading_6 }}</h3><p class="person__role">{{ section.settings.text_15 }}</p></div></div>
+            <p>{{ section.settings.text_16 }}</p>
+            <p class="person__packs">{{ section.settings.text_17 }}</p>
+          </li>
+          <li class="person reveal">
+            <div class="person__id"><span class="avatar avatar--ember" aria-hidden="true">AB</span><div><h3>{{ section.settings.heading_7 }}</h3><p class="person__role">{{ section.settings.text_18 }}</p></div></div>
+            <p>{{ section.settings.text_19 }}</p>
+            <p class="person__packs">{{ section.settings.text_20 }}</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Six of the 26.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "The producers"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Six of the 26."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Every pack is built by the person whose name is on it. These six run the label day to day."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Ines Varga"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Founder · Techno"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Still plays the Thursday night. Cuts every drum hit through the same 1990s desk she started on."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "14 packs · Rotterdam"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Dayo Adeyemi"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "A&amp;R · UK Garage"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "Signs new producers and chases the swing. Made Low Light Garage from late-night bus recordings."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_8",
+      "label": "Text 8",
+      "default": "11 packs · London"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Sol Marchetti"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_9",
+      "label": "Text 9",
+      "default": "Studio lead · Deep House"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_10",
+      "label": "Text 10",
+      "default": "Runs the Montréal room and its wall of Rhodes, organs and tape. The hands behind Velvet Rooms."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_11",
+      "label": "Text 11",
+      "default": "17 packs · Montréal"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Noor Haddad"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_12",
+      "label": "Text 12",
+      "default": "Booth lead · Software"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_13",
+      "label": "Text 13",
+      "default": "Built the key finder in a weekend, then spent two years making it right. DJs every other Saturday."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_14",
+      "label": "Text 14",
+      "default": "The Booth · Rotterdam"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_6",
+      "label": "Heading 6",
+      "default": "Kasper Lind"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_15",
+      "label": "Text 15",
+      "default": "Mastering · Drum &amp; Bass"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_16",
+      "label": "Text 16",
+      "default": "Masters every pack so a loop from 2018 sits next to one from last week. Wrote Halfstep Haze."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_17",
+      "label": "Text 17",
+      "default": "9 packs · Montréal"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_7",
+      "label": "Heading 7",
+      "default": "Aiko Brandt"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_18",
+      "label": "Text 18",
+      "default": "Sound design · One-shots"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_19",
+      "label": "Text 19",
+      "default": "Foley, found sound and very small synths. Nothing leaves her desk without a name and a key."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_20",
+      "label": "Text 20",
+      "default": "12 packs · Rotterdam"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Six of the 26.",
+      "category": "About · Sublevel Audio"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,17 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "pagehead": {
+      "type": "contact-page-head",
+      "settings": {}
+    },
+    "write": {
+      "type": "contact-write",
+      "settings": {}
+    }
+  },
+  "order": [
+    "pagehead",
+    "write"
+  ]
+}

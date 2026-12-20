@@ -1,0 +1,142 @@
+<section class="section section--flush" aria-labelledby="write-title">
+      <h2 class="sr-only" id="write-title">{{ section.settings.heading }}</h2>
+      <div class="wrap contact">
+        <form class="contact-form reveal" aria-labelledby="form-title" data-slapform-success="Got it. Your message is in the booth, and one of us will write back within a day." action="{% if settings.slapform_form_id != blank %}https://api.slapform.com/{{ settings.slapform_form_id | escape }}{% endif %}" method="POST" data-slapform>
+<input class="slap-honey" type="text" name="slap_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="contact-form__head">
+            <p class="kicker"><span class="dot" aria-hidden="true"></span>Channel 01 · Messages</p>
+            <h3 id="form-title">{{ section.settings.heading_2 }}</h3>
+          </div>
+          <div class="field">
+            <label for="contact-name">Your name</label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="contact-email">Your email</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+          </div>
+          <div class="field">
+            <label for="contact-topic">What it is about</label>
+            <select id="contact-topic" name="topic">
+              <option>My account or credits</option>
+              <option>The licence</option>
+              <option>The Booth and DJ tools</option>
+              <option>Pitching a pack</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="contact-message">Your message</label>
+            <textarea id="contact-message" name="message" rows="6" required placeholder="Can I use a Velvet Rooms loop in a film score?"></textarea>
+          </div>
+          <button class="btn btn--primary" type="submit">{{ section.settings.button | escape }}</button>
+          <p class="form-status" role="status"></p>
+        </form>
+
+        <div class="contact__side">
+          <div class="tile reveal">
+            <div class="tile__text">
+              <p class="kicker">{{ section.settings.text }}</p>
+              <h3>{{ section.settings.heading_3 }}</h3>
+            </div>
+            <dl class="rooms">
+              <div><dt>Rotterdam</dt><dd>Maashaven Zuidzijde 14, basement. Studio hours 10:00 to 19:00 CET.</dd></div>
+              <div><dt>Montréal</dt><dd>5445 avenue de Gaspé, studio 302. Studio hours 10:00 to 19:00 ET.</dd></div>
+              <div><dt>Email</dt><dd><a href="{{ section.settings.link_url | default: 'mailto:support@dreamr.design' }}">{{ section.settings.link | escape }}</a></dd></div>
+              <div><dt>Replies</dt><dd>Within a day, usually within the hour.</dd></div>
+            </dl>
+          </div>
+          <div class="tile reveal">
+            <div class="tile__text">
+              <p class="kicker">{{ section.settings.text_2 }}</p>
+              <h3>{{ section.settings.heading_4 }}</h3>
+            </div>
+            <ul class="ticks">
+              <li><span>Licence questions are often answered in the <a href="{{ section.settings.link_2_url | default: '/pages/pricing#faq' }}">{{ section.settings.link_2 | escape }}</a>.</span></li>
+              <li>Pitching a pack? Send a private link to five loops, dry, with tempo and key in the file names.</li>
+              <li>For account help, write from the email on your account so we can find it fast.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Write to Sublevel",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Write to Sublevel"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Send a message"
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Send message"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "The two rooms"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Where the sounds are made."
+    },
+    {
+      "type": "text",
+      "id": "link",
+      "label": "Link",
+      "default": "support@dreamr.design"
+    },
+    {
+      "type": "url",
+      "id": "link_url",
+      "label": "Link: goes to",
+      "info": "Empty goes to mailto:support@dreamr.design"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Before you write"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Three things that save a reply."
+    },
+    {
+      "type": "text",
+      "id": "link_2",
+      "label": "Link 2",
+      "default": "pricing small print"
+    },
+    {
+      "type": "url",
+      "id": "link_2_url",
+      "label": "Link 2: goes to",
+      "info": "Empty goes to /pages/pricing#faq"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Write to Sublevel",
+      "category": "Contact · Sublevel Audio"
+    }
+  ]
+}
+{% endschema %}

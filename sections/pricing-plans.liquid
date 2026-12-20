@@ -1,0 +1,203 @@
+<section class="section section--flush" aria-labelledby="plans-title">
+      <div class="wrap">
+        <h2 class="sr-only" id="plans-title">{{ section.settings.heading }}</h2>
+        <div class="plans">
+          <article class="plan reveal">
+            <div class="plan__head"><h3>{{ section.settings.heading_2 }}</h3><p>{{ section.settings.text }}</p></div>
+            <div class="plan__price"><strong><sup>$</sup><span data-monthly="9.99" data-yearly="8.33">9.99</span></strong><span data-monthly="per month, billed monthly" data-yearly="per month, billed $99.90 a year">per month, billed monthly</span></div>
+            <div class="plan__credits"><span>Credits a month</span><b>100</b></div>
+            <ul class="ticks">
+              <li>The full library, 38,400 sounds</li>
+              <li>Unused credits roll over, up to 200</li>
+              <li>Royalty-free licence for release</li>
+              <li>Previews in key and at your tempo</li>
+            </ul>
+            <a class="btn btn--ghost btn--block" href="{{ section.settings.button_url | default: '/pages/contact' }}">{{ section.settings.button | escape }}</a>
+          </article>
+          <article class="plan plan--featured reveal">
+            <span class="plan__badge">Most chosen</span>
+            <div class="plan__head"><h3>{{ section.settings.heading_3 }}</h3><p>{{ section.settings.text_2 }}</p></div>
+            <div class="plan__price"><strong><sup>$</sup><span data-monthly="19.99" data-yearly="16.66">19.99</span></strong><span data-monthly="per month, billed monthly" data-yearly="per month, billed $199.90 a year">per month, billed monthly</span></div>
+            <div class="plan__credits"><span>Credits a month</span><b>300</b></div>
+            <ul class="ticks">
+              <li>Everything in Starter</li>
+              <li>Unused credits roll over, up to 600</li>
+              <li>MIDI files and synth presets</li>
+              <li>New packs 48 hours before release</li>
+            </ul>
+            <a class="btn btn--primary btn--block" href="{{ section.settings.button_2_url | default: '/pages/contact' }}">{{ section.settings.button_2 | escape }}</a>
+          </article>
+          <article class="plan reveal">
+            <div class="plan__head"><h3>{{ section.settings.heading_4 }}</h3><p>{{ section.settings.text_3 }}</p></div>
+            <div class="plan__price"><strong><sup>$</sup><span data-monthly="39.99" data-yearly="33.33">39.99</span></strong><span data-monthly="per month, billed monthly" data-yearly="per month, billed $399.90 a year">per month, billed monthly</span></div>
+            <div class="plan__credits"><span>Credits a month</span><b>800</b></div>
+            <ul class="ticks">
+              <li>Everything in Producer</li>
+              <li>Credits never expire while subscribed</li>
+              <li>Three seats, one shared balance</li>
+              <li>The Booth included, plus priority support</li>
+            </ul>
+            <a class="btn btn--ghost btn--block" href="{{ section.settings.button_3_url | default: '/pages/contact' }}">{{ section.settings.button_3 | escape }}</a>
+          </article>
+          <article class="plan reveal">
+            <div class="plan__head"><h3>{{ section.settings.heading_5 }}</h3><p>{{ section.settings.text_4 }}</p></div>
+            <div class="plan__price"><strong><sup>$</sup><span data-monthly="14.99" data-yearly="12.49">14.99</span></strong><span data-monthly="per month, billed monthly" data-yearly="per month, billed $149.90 a year">per month, billed monthly</span></div>
+            <div class="plan__credits"><span>Credits a month</span><b>50</b></div>
+            <ul class="ticks">
+              <li>BPM, key and energy finder, offline</li>
+              <li>Camelot wheel and set planner</li>
+              <li>Unlimited four-stem splits</li>
+              <li>Monthly DJ edits and transition packs</li>
+            </ul>
+            <a class="btn btn--ghost btn--block" href="{{ section.settings.button_4_url | default: '/pages/contact' }}">{{ section.settings.button_4 | escape }}</a>
+          </article>
+        </div>
+        <div class="single reveal">
+          <div>
+            <h3>{{ section.settings.heading_6 }}</h3>
+            <p>{{ section.settings.text_5 }}</p>
+          </div>
+          <a class="btn btn--ghost" href="{{ section.settings.button_5_url | default: '/#packs' }}">{{ section.settings.button_5 | escape }}</a>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Plans",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Plans"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Starter"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "For sketching ideas and topping up drums."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Start Starter"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Producer"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "For finishing tracks every week."
+    },
+    {
+      "type": "text",
+      "id": "button_2",
+      "label": "Button 2",
+      "default": "Start Producer"
+    },
+    {
+      "type": "url",
+      "id": "button_2_url",
+      "label": "Button 2: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Label"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "For small labels, studios and teams."
+    },
+    {
+      "type": "text",
+      "id": "button_3",
+      "label": "Button 3",
+      "default": "Start Label"
+    },
+    {
+      "type": "url",
+      "id": "button_3_url",
+      "label": "Button 3: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Booth"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "DJ tools, with a few sounds on the side."
+    },
+    {
+      "type": "text",
+      "id": "button_4",
+      "label": "Button 4",
+      "default": "Start Booth"
+    },
+    {
+      "type": "url",
+      "id": "button_4_url",
+      "label": "Button 4: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_6",
+      "label": "Heading 6",
+      "default": "Just want one pack?"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Buy any pack outright from $19. Same licence, no subscription, no credits to track. Download it as many times as you like."
+    },
+    {
+      "type": "text",
+      "id": "button_5",
+      "label": "Button 5",
+      "default": "Browse single packs"
+    },
+    {
+      "type": "url",
+      "id": "button_5_url",
+      "label": "Button 5: goes to",
+      "info": "Empty goes to /#packs"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Plans",
+      "category": "Pricing · Sublevel Audio"
+    }
+  ]
+}
+{% endschema %}

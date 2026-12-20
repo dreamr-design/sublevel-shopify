@@ -1,0 +1,32 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "pagehead": {
+      "type": "pricing-page-head",
+      "settings": {}
+    },
+    "plans": {
+      "type": "pricing-plans",
+      "settings": {}
+    },
+    "compare": {
+      "type": "pricing-compare",
+      "settings": {}
+    },
+    "faq": {
+      "type": "pricing-faq",
+      "settings": {}
+    },
+    "closing": {
+      "type": "pricing-closing",
+      "settings": {}
+    }
+  },
+  "order": [
+    "pagehead",
+    "plans",
+    "compare",
+    "faq",
+    "closing"
+  ]
+}

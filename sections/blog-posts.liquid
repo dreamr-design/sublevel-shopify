@@ -1,0 +1,68 @@
+{% paginate blog.articles by 6 %}
+<section class="section section--flush" aria-labelledby="posts-title">
+      <div class="wrap">
+        <h2 class="sr-only" id="posts-title">{{ section.settings.heading }}</h2>
+        <div class="posts">
+          {% for article in blog.articles %}
+            <article class="post-card reveal">
+              <div class="cover"><img src="{% if article.image %}{{ article.image | image_url: width: 1200 }}{% else %}{{ 'img-blog-velvet-rooms.svg' | asset_url }}{% endif %}" alt="{% if article.image %}{{ article.image.alt | escape }}{% else %}An audio waveform played partway through, under a warm orange glow and a haze of indigo light{% endif %}" width="800" height="600" loading="lazy"></div>
+              <div class="post-card__body">
+                <p class="post-card__tag">{{ section.settings.text }}</p>
+                <h2 class="post-card__title"><a href="{{ article.url }}">{{ article.title | escape }}</a></h2>
+                <p class="post-card__excerpt">{{ article.excerpt_or_content | strip_html | truncate: 200 | escape }}</p>
+                <p class="post-card__meta"><span>Sublevel Audio</span><span class="post-card__date">{{ article.published_at | date: '%B %-d, %Y' }}</span></p>
+              </div>
+            </article>
+          {% endfor %}
+        </div>
+
+        <nav class="pagination" aria-label="Blog pages">
+          {% if paginate.previous %}<a class="pagination__step" href="{{ paginate.previous.url }}">{{ section.settings.link | escape }}</a>{% endif %}
+          {% if paginate.next %}<a class="pagination__step pagination__step--older" href="{{ paginate.next.url }}">{{ section.settings.link_2 | escape }}</a>{% endif %}
+        </nav>
+      </div>
+    </section>
+{% endpaginate %}
+
+{% schema %}
+{
+  "name": "Latest posts",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Latest posts"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Booth notes"
+    },
+    {
+      "type": "text",
+      "id": "link",
+      "label": "Link",
+      "default": "← Newer"
+    },
+    {
+      "type": "text",
+      "id": "link_2",
+      "label": "Link 2",
+      "default": "Older →"
+    }
+  ],
+  "enabled_on": {
+    "templates": [
+      "blog"
+    ]
+  },
+  "presets": [
+    {
+      "name": "Latest posts",
+      "category": "Blog · Sublevel Audio"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,90 @@
+<section class="section section--line" aria-labelledby="principles-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h2 id="principles-title">{{ section.settings.heading }}</h2>
+          </div>
+        </div>
+        <ol class="principles">
+          <li class="reveal"><h3>{{ section.settings.heading_2 }}</h3><p>{{ section.settings.text_2 }}</p></li>
+          <li class="reveal"><h3>{{ section.settings.heading_3 }}</h3><p>{{ section.settings.text_3 }}</p></li>
+          <li class="reveal"><h3>{{ section.settings.heading_4 }}</h3><p>{{ section.settings.text_4 }}</p></li>
+          <li class="reveal"><h3>{{ section.settings.heading_5 }}</h3><p>{{ section.settings.text_5 }}</p></li>
+        </ol>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Four rules we don't bend.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "How we work"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Four rules we don't bend."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Played, not generated."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Every sound comes from a person, an instrument and a room. We say which room."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Dry by default."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Loops ship clean, with wet versions beside them. Your mix, your reverb."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "One licence, one paragraph."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Release it, sync it, play it out. If a rule needs a lawyer to read, we rewrite it."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Producers paid first."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Half of every credit spent on a pack goes to its maker, paid monthly, reported openly."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Four rules we don't bend.",
+      "category": "About · Sublevel Audio"
+    }
+  ]
+}
+{% endschema %}

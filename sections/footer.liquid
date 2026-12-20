@@ -1,0 +1,234 @@
+<footer class="site-footer">
+    <div class="wrap footer__grid">
+      <div class="footer__blurb">
+        <a class="logo" href="{{ routes.root_url }}" aria-label="{{ section.settings.logo_spoken_name | escape }}">
+          <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path d="M12 1.5a10.5 10.5 0 0 1 0 21 6 10.5 0 0 0 0-21z"/></svg>
+          <span>{{ section.settings.logo | escape }}</span>
+        </a>
+        <p>{{ section.settings.text }}</p>
+      </div>
+      <div class="footer__col">
+        <p class="footer__head">{{ section.settings.text_2 }}</p>
+        <a href="{{ section.settings.link_url | default: '/#packs' }}">{{ section.settings.link | escape }}</a>
+        <a href="{{ section.settings.link_2_url | default: '/#packs' }}">{{ section.settings.link_2 | escape }}</a>
+        <a href="{{ section.settings.link_3_url | default: '/pages/pricing' }}">{{ section.settings.link_3 | escape }}</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__head">{{ section.settings.text_3 }}</p>
+        <a href="{{ section.settings.link_4_url | default: '/#tools' }}">{{ section.settings.link_4 | escape }}</a>
+        <a href="{{ section.settings.link_5_url | default: '/#tools' }}">{{ section.settings.link_5 | escape }}</a>
+        <a href="{{ section.settings.link_6_url | default: '/#tools' }}">{{ section.settings.link_6 | escape }}</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__head">{{ section.settings.text_4 }}</p>
+        <a href="{{ section.settings.link_7_url | default: '/pages/about' }}">{{ section.settings.link_7 | escape }}</a>
+        <a href="{{ section.settings.link_8_url | default: '/pages/pricing' }}">{{ section.settings.link_8 | escape }}</a>
+        <a href="{{ section.settings.link_9_url | default: '/pages/pricing#faq' }}">{{ section.settings.link_9 | escape }}</a>
+        <a href="{{ section.settings.link_10_url | default: '/blogs/news' }}">{{ section.settings.link_10 | escape }}</a>
+        <a href="{{ section.settings.link_11_url | default: '/pages/contact' }}">{{ section.settings.link_11 | escape }}</a>
+      </div>
+    </div>
+    <div class="wrap footer__base">
+      <p>© {{ 'now' | date: '%Y' }} {{ section.settings.text_5 | escape }}</p>
+      <p class="mono">{{ section.settings.text_6 }}</p>
+    </div>
+    {% if settings.footer_credit %}<p class="theme-credit">Free theme by <a href="https://dreamr-design.github.io/dreamr-web" rel="noopener">Dreamr</a>. Built with <a href="https://chatsy.ai" rel="noopener">Chatsy AI chat</a> and <a href="https://slapform.com" rel="noopener">Slapform forms</a>.</p>{% endif %}
+  </footer>
+
+{% schema %}
+{
+  "name": "Footer",
+  "settings": [
+    {
+      "type": "text",
+      "id": "logo",
+      "label": "Logo",
+      "default": "sublevel"
+    },
+    {
+      "type": "text",
+      "id": "logo_spoken_name",
+      "label": "Logo spoken name",
+      "default": "Sublevel Audio, home"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "A label and collective of club producers making royalty-free sample packs and DJ tools. Recorded in Rotterdam and Montréal, after dark."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Sounds"
+    },
+    {
+      "type": "text",
+      "id": "link",
+      "label": "Link",
+      "default": "New packs"
+    },
+    {
+      "type": "url",
+      "id": "link_url",
+      "label": "Link: goes to",
+      "info": "Empty goes to /#packs"
+    },
+    {
+      "type": "text",
+      "id": "link_2",
+      "label": "Link 2",
+      "default": "Genres"
+    },
+    {
+      "type": "url",
+      "id": "link_2_url",
+      "label": "Link 2: goes to",
+      "info": "Empty goes to /#packs"
+    },
+    {
+      "type": "text",
+      "id": "link_3",
+      "label": "Link 3",
+      "default": "Single packs"
+    },
+    {
+      "type": "url",
+      "id": "link_3_url",
+      "label": "Link 3: goes to",
+      "info": "Empty goes to /pages/pricing"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Booth"
+    },
+    {
+      "type": "text",
+      "id": "link_4",
+      "label": "Link 4",
+      "default": "Camelot wheel"
+    },
+    {
+      "type": "url",
+      "id": "link_4_url",
+      "label": "Link 4: goes to",
+      "info": "Empty goes to /#tools"
+    },
+    {
+      "type": "text",
+      "id": "link_5",
+      "label": "Link 5",
+      "default": "Key finder"
+    },
+    {
+      "type": "url",
+      "id": "link_5_url",
+      "label": "Link 5: goes to",
+      "info": "Empty goes to /#tools"
+    },
+    {
+      "type": "text",
+      "id": "link_6",
+      "label": "Link 6",
+      "default": "Stem splitter"
+    },
+    {
+      "type": "url",
+      "id": "link_6_url",
+      "label": "Link 6: goes to",
+      "info": "Empty goes to /#tools"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Company"
+    },
+    {
+      "type": "text",
+      "id": "link_7",
+      "label": "Link 7",
+      "default": "About"
+    },
+    {
+      "type": "url",
+      "id": "link_7_url",
+      "label": "Link 7: goes to",
+      "info": "Empty goes to /pages/about"
+    },
+    {
+      "type": "text",
+      "id": "link_8",
+      "label": "Link 8",
+      "default": "Pricing"
+    },
+    {
+      "type": "url",
+      "id": "link_8_url",
+      "label": "Link 8: goes to",
+      "info": "Empty goes to /pages/pricing"
+    },
+    {
+      "type": "text",
+      "id": "link_9",
+      "label": "Link 9",
+      "default": "Licence"
+    },
+    {
+      "type": "url",
+      "id": "link_9_url",
+      "label": "Link 9: goes to",
+      "info": "Empty goes to /pages/pricing#faq"
+    },
+    {
+      "type": "text",
+      "id": "link_10",
+      "label": "Link 10",
+      "default": "Blog"
+    },
+    {
+      "type": "url",
+      "id": "link_10_url",
+      "label": "Link 10: goes to",
+      "info": "Empty goes to /blogs/news"
+    },
+    {
+      "type": "text",
+      "id": "link_11",
+      "label": "Link 11",
+      "default": "Contact"
+    },
+    {
+      "type": "url",
+      "id": "link_11_url",
+      "label": "Link 11: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Sublevel Audio B.V. All sounds royalty-free."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "Made after dark · 51.92° N"
+    }
+  ],
+  "enabled_on": {
+    "groups": [
+      "footer"
+    ]
+  },
+  "presets": [
+    {
+      "name": "Footer"
+    }
+  ]
+}
+{% endschema %}

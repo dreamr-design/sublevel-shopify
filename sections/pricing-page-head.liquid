@@ -1,0 +1,38 @@
+<section class="page-head">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="wrap">
+        <p class="kicker"><span class="dot" aria-hidden="true"></span>Pricing</p>
+        <h1>Pay in credits. <span class="muted">Keep every sound.</span></h1>
+        <p class="lead">{{ section.settings.text }}</p>
+        <div class="billing" role="group" aria-label="Billing period">
+          <button type="button" data-billing="monthly" aria-pressed="true">{{ section.settings.button | escape }}</button>
+          <button type="button" data-billing="yearly" aria-pressed="false">Yearly <small>2 months free</small></button>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Pay in credits. Keep...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Pick a monthly credit balance for the sample library, add the Booth for DJ tools, or buy a single pack outright. Every plan starts with a 14-day trial and 100 free credits."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Monthly"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Pay in credits. Keep...",
+      "category": "Pricing · Sublevel Audio"
+    }
+  ]
+}
+{% endschema %}

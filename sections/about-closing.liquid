@@ -1,0 +1,52 @@
+<section class="section closing" aria-labelledby="closing-title">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="wrap reveal">
+        <p class="kicker"><span class="dot" aria-hidden="true"></span>Join the room</p>
+        <h2 id="closing-title">{{ section.settings.heading }}</h2>
+        <div class="actions"><a class="btn btn--primary" href="{{ section.settings.button_url | default: '/pages/pricing' }}">{{ section.settings.button | escape }}</a><a class="btn btn--ghost" href="{{ section.settings.button_2_url | default: '/#packs' }}">{{ section.settings.button_2 | escape }}</a></div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Make something for...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Make something for the late crowd."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Start with 100 free credits"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to /pages/pricing"
+    },
+    {
+      "type": "text",
+      "id": "button_2",
+      "label": "Button 2",
+      "default": "Hear the packs"
+    },
+    {
+      "type": "url",
+      "id": "button_2_url",
+      "label": "Button 2: goes to",
+      "info": "Empty goes to /#packs"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Make something for...",
+      "category": "About · Sublevel Audio"
+    }
+  ]
+}
+{% endschema %}

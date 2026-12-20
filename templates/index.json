@@ -1,0 +1,37 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "hero": {
+      "type": "home-hero",
+      "settings": {}
+    },
+    "packs": {
+      "type": "home-packs",
+      "settings": {}
+    },
+    "tools": {
+      "type": "home-tools",
+      "settings": {}
+    },
+    "credits": {
+      "type": "home-credits",
+      "settings": {}
+    },
+    "quotes": {
+      "type": "home-quotes",
+      "settings": {}
+    },
+    "closing": {
+      "type": "home-closing",
+      "settings": {}
+    }
+  },
+  "order": [
+    "hero",
+    "packs",
+    "tools",
+    "credits",
+    "quotes",
+    "closing"
+  ]
+}

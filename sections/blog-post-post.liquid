@@ -1,0 +1,53 @@
+<article class="post">
+      <header class="page-head post-head">
+        <div class="glow" aria-hidden="true"></div>
+        <div class="wrap">
+          <p class="kicker"><span class="dot" aria-hidden="true"></span>Booth notes</p>
+          <h1>{{ article.title | escape }}</h1>
+          <p class="lead">{{ article.excerpt_or_content | strip_html | truncate: 200 | escape }}</p>
+          <p class="post-meta"><span>Sublevel Audio</span><span>{{ article.published_at | date: '%B %-d, %Y' }}</span></p>
+        </div>
+      </header>
+
+      <div class="wrap post-lead">
+        <img src="{% if article.image %}{{ article.image | image_url: width: 1200 }}{% else %}{{ 'img-blog-velvet-rooms.svg' | asset_url }}{% endif %}" alt="{% if article.image %}{{ article.image.alt | escape }}{% else %}An audio waveform played partway through, under a warm orange glow and a haze of indigo light{% endif %}" width="800" height="600">
+      </div>
+
+      <div class="wrap">
+        <div class="post-body">
+          {{ article.content }}
+        </div>
+        <a class="link-arrow post-back" href="{{ section.settings.link_url | default: '/blogs/news' }}">{{ section.settings.link | escape }}</a>
+      </div>
+    </article>
+
+{% schema %}
+{
+  "name": "Post",
+  "settings": [
+    {
+      "type": "text",
+      "id": "link",
+      "label": "Link",
+      "default": "← Back to the blog"
+    },
+    {
+      "type": "url",
+      "id": "link_url",
+      "label": "Link: goes to",
+      "info": "Empty goes to /blogs/news"
+    }
+  ],
+  "enabled_on": {
+    "templates": [
+      "article"
+    ]
+  },
+  "presets": [
+    {
+      "name": "Post",
+      "category": "Booth notes · Sublevel Audio"
+    }
+  ]
+}
+{% endschema %}

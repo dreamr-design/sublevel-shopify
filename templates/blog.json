@@ -1,0 +1,17 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "pagehead": {
+      "type": "blog-page-head",
+      "settings": {}
+    },
+    "posts": {
+      "type": "blog-posts",
+      "settings": {}
+    }
+  },
+  "order": [
+    "pagehead",
+    "posts"
+  ]
+}
